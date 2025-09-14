@@ -1,0 +1,1 @@
+Code for blog post https://carlpaton.github.io/2025/09/dotnet-mcp-server/
